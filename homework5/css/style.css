@@ -1,0 +1,99 @@
+
+body {
+  margin: 0;
+  overflow-y: hidden;
+  overflow-x: hidden;
+}
+
+main {
+  display: flex;
+  padding: 50px;
+}
+
+#contact-section #contact-us {
+  font-family: sans-serif;
+  text-shadow: 1px 2px 2px rgb(135, 134, 134);
+}
+
+#contact-section #def h1 {
+  border-bottom: 4px solid goldenrod;
+  width: 200px;
+}
+
+#contact-section #def p {
+  color: gray;
+  font-weight: bold;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande',
+    'Lucida Sans', Arial, sans-serif;
+  width: 28%;
+}
+
+#contact-section #icons h1 {
+  display: inline-block;
+  font-size: 20px;
+  margin: 5px;
+  margin-bottom: 10px;
+  font-weight: unset;
+}
+
+#contact-section img {
+  width: 400px;
+}
+
+#form-section #form-head h1 {
+  border-bottom: 4px solid goldenrod;
+  width: 200px;
+  text-shadow: 1px 2px 2px rgb(135, 134, 134);
+  white-space: nowrap;
+}
+
+#form-section .inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 50px;
+}
+
+#form-section .inputs .input {
+  width: 300px;
+  padding: 15px;
+}
+
+#form-section .inputs textarea {
+  height: 100px;
+}
+
+#form-section input::placeholder,
+#form-section textarea::placeholder {
+  font-family: sans-serif;
+  font-size: 16px;
+  color: rgb(174, 174, 174);
+}
+
+#sub {
+  width: 70px;
+  padding: 5px;
+  background-color: rgb(97, 97, 97);
+  border: 0;
+  border-radius: 3px;
+  color: orange;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+footer {
+  background-color: rgb(97, 97, 97);
+  color: white;
+  text-align: center;
+  width: 100%;
+}
+
+footer h4 {
+  padding: 13px;
+  font-family: sans-serif;
+  font-size: 15px;
+}
+
+footer h4 span {
+  color: orange;
+}

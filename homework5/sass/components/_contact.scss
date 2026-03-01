@@ -1,0 +1,33 @@
+#contact-section {
+  #contact-us {
+    font-family: $main-font;
+    @include shadow-text;
+  }
+
+  #def {
+    h1 {
+      @include title-style;
+    }
+
+    p {
+      color: $light-gray;
+      font-weight: bold;
+      font-family: $secondary-font;
+      width: 28%;
+    }
+  }
+
+  #icons {
+    h1 {
+      display: inline-block;
+      font-size: 20px;
+      margin: 5px;
+      margin-bottom: 10px;
+      font-weight: unset;
+    }
+  }
+
+  img {
+    width: 400px;
+  }
+}

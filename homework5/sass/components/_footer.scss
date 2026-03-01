@@ -1,0 +1,16 @@
+footer {
+  background-color: $dark-gray;
+  color: white;
+  text-align: center;
+  width: 100%;
+
+  h4 {
+    padding: 13px;
+    font-family: $main-font;
+    font-size: 15px;
+
+    span {
+      color: $accent-color;
+    }
+  }
+}
